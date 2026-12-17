@@ -1,0 +1,14 @@
+{
+  "name": "Campus Canteen Ordering System",
+  "short_name": "Campus Canteen",
+  "description": "Browse the campus canteen menu and place food orders.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f8f5",
+  "theme_color": "#176b45",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}
+  ]
+}

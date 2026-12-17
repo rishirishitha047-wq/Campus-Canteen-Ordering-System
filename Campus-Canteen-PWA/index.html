@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#176b45">
+  <meta name="description" content="Campus Canteen - browse the menu and place your food order.">
+  <title>Campus Canteen</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon-192.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-icon">🍽️</span><div><h1>Campus Canteen</h1><p>Fresh food. Easy ordering.</p></div></div>
+    <button id="installBtn" class="install-btn" hidden>Install App</button>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div><p class="eyebrow">WELCOME, STUDENT!</p><h2>Your campus food,<br><span>just a tap away.</span></h2>
+      <p>Choose your favourites and place your order in seconds.</p></div>
+      <div class="hero-art" aria-hidden="true">🥪 🥤</div>
+    </section>
+
+    <section class="menu-section">
+      <div class="section-heading"><div><p class="eyebrow">OUR MENU</p><h2>Popular items</h2></div><span class="menu-note">Made fresh daily</span></div>
+      <div id="menu" class="menu-grid"></div>
+    </section>
+
+    <section class="order-layout">
+      <div class="cart-panel">
+        <div class="section-heading"><div><p class="eyebrow">YOUR SELECTION</p><h2>Shopping cart</h2></div><span id="cartCount" class="count">0 items</span></div>
+        <div id="cartItems" class="cart-items"><p class="empty">Your cart is empty. Add something tasty!</p></div>
+        <div class="total-row"><strong>Total</strong><strong id="total">₹0</strong></div>
+        <button id="placeOrder" class="primary-btn" disabled>Place order</button>
+      </div>
+      <div class="info-panel"><div class="info-icon">⏱️</div><h3>Quick and simple</h3><p>Place your order online and collect it from the campus canteen.</p><div class="info-icon second">📱</div><h3>Works like an app</h3><p>Install this PWA on a supported device for easy access.</p><p id="networkStatus" class="network-status">Checking connection...</p></div>
+    </section>
+
+    <section class="orders-section">
+      <div class="section-heading"><div><p class="eyebrow">ORDER HISTORY</p><h2>Recent orders</h2></div></div>
+      <div id="orderHistory" class="history-list"><p class="empty">Your placed orders will appear here.</p></div>
+    </section>
+  </main>
+
+  <footer><p>© 2026 Campus Canteen Ordering System · Student project</p></footer>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
